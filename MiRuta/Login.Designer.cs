@@ -41,6 +41,7 @@
             label3 = new Label();
             txtUserLogin = new TextBox();
             label2 = new Label();
+            btnRegistro = new Button();
             panel2.SuspendLayout();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
@@ -49,6 +50,7 @@
             // panel2
             // 
             panel2.BackColor = Color.White;
+            panel2.Controls.Add(btnRegistro);
             panel2.Controls.Add(txtContraLogin);
             panel2.Controls.Add(panel1);
             panel2.Controls.Add(lblOlvideContra);
@@ -105,11 +107,11 @@
             label5.AutoSize = true;
             label5.Font = new Font("Segoe UI Variable Display", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label5.ForeColor = Color.OrangeRed;
-            label5.Location = new Point(4, 213);
+            label5.Location = new Point(19, 205);
             label5.Name = "label5";
-            label5.Size = new Size(128, 26);
+            label5.Size = new Size(89, 26);
             label5.TabIndex = 10;
-            label5.Text = "MI RUTA APP";
+            label5.Text = "MI RUTA";
             label5.Click += label5_Click;
             // 
             // lblOlvideContra
@@ -118,7 +120,7 @@
             lblOlvideContra.Cursor = Cursors.Hand;
             lblOlvideContra.Font = new Font("Segoe UI Variable Display", 9F, FontStyle.Bold);
             lblOlvideContra.ForeColor = Color.OrangeRed;
-            lblOlvideContra.Location = new Point(291, 288);
+            lblOlvideContra.Location = new Point(292, 321);
             lblOlvideContra.Name = "lblOlvideContra";
             lblOlvideContra.Size = new Size(152, 16);
             lblOlvideContra.TabIndex = 9;
@@ -202,6 +204,22 @@
             label2.Text = "INICIAR SESIÓN";
             label2.Click += label2_Click;
             // 
+            // btnRegistro
+            // 
+            btnRegistro.BackColor = Color.Transparent;
+            btnRegistro.Cursor = Cursors.Hand;
+            btnRegistro.FlatAppearance.BorderSize = 0;
+            btnRegistro.FlatStyle = FlatStyle.Flat;
+            btnRegistro.Font = new Font("Segoe UI Variable Display", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnRegistro.ForeColor = Color.OrangeRed;
+            btnRegistro.Location = new Point(206, 280);
+            btnRegistro.Name = "btnRegistro";
+            btnRegistro.RightToLeft = RightToLeft.No;
+            btnRegistro.Size = new Size(323, 34);
+            btnRegistro.TabIndex = 13;
+            btnRegistro.Text = "Registrarse";
+            btnRegistro.UseVisualStyleBackColor = false;
+            // 
             // Login
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -234,5 +252,6 @@
         private PictureBox pictureBox1;
         private Panel panel1;
         private TextBox txtContraLogin;
+        private Button btnRegistro;
     }
 }
