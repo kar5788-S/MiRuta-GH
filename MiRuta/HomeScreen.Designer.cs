@@ -58,8 +58,9 @@
             // label5
             // 
             label5.AutoSize = true;
+            label5.BackColor = Color.Transparent;
             label5.Font = new Font("Segoe UI Variable Display", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label5.ForeColor = Color.OrangeRed;
+            label5.ForeColor = Color.White;
             label5.Location = new Point(61, 21);
             label5.Name = "label5";
             label5.Size = new Size(87, 17);
@@ -126,7 +127,7 @@
             // 
             // panelMenuAdmin
             // 
-            panelMenuAdmin.BackColor = Color.MidnightBlue;
+            panelMenuAdmin.BackColor = Color.FromArgb(18, 67, 162);
             panelMenuAdmin.Controls.Add(panel8);
             panelMenuAdmin.Controls.Add(panel7);
             panelMenuAdmin.Controls.Add(btnCerrar);
@@ -152,7 +153,7 @@
             // 
             // panel8
             // 
-            panel8.BackColor = Color.OrangeRed;
+            panel8.BackColor = Color.FromArgb(238, 131, 40);
             panel8.Location = new Point(4, 557);
             panel8.Name = "panel8";
             panel8.Size = new Size(5, 31);
@@ -160,15 +161,16 @@
             // 
             // panel7
             // 
-            panel7.BackColor = Color.OrangeRed;
+            panel7.BackColor = Color.FromArgb(238, 131, 40);
             panel7.Location = new Point(0, 365);
             panel7.Name = "panel7";
             panel7.Size = new Size(5, 31);
             panel7.TabIndex = 20;
+            panel7.Paint += panel7_Paint;
             // 
             // btnCerrar
             // 
-            btnCerrar.BackColor = Color.MidnightBlue;
+            btnCerrar.BackColor = Color.Transparent;
             btnCerrar.Cursor = Cursors.Hand;
             btnCerrar.FlatAppearance.BorderSize = 0;
             btnCerrar.FlatAppearance.MouseOverBackColor = Color.OrangeRed;
@@ -189,7 +191,7 @@
             // 
             // btnConfi
             // 
-            btnConfi.BackColor = Color.MidnightBlue;
+            btnConfi.BackColor = Color.Transparent;
             btnConfi.Cursor = Cursors.Hand;
             btnConfi.FlatAppearance.BorderSize = 0;
             btnConfi.FlatAppearance.MouseOverBackColor = Color.OrangeRed;
@@ -209,7 +211,7 @@
             // 
             // panel6
             // 
-            panel6.BackColor = Color.OrangeRed;
+            panel6.BackColor = Color.FromArgb(238, 131, 40);
             panel6.Location = new Point(0, 328);
             panel6.Name = "panel6";
             panel6.Size = new Size(5, 31);
@@ -217,7 +219,7 @@
             // 
             // btnUsuario
             // 
-            btnUsuario.BackColor = Color.MidnightBlue;
+            btnUsuario.BackColor = Color.Transparent;
             btnUsuario.Cursor = Cursors.Hand;
             btnUsuario.FlatAppearance.BorderSize = 0;
             btnUsuario.FlatAppearance.MouseOverBackColor = Color.OrangeRed;
@@ -238,7 +240,7 @@
             // 
             // panel5
             // 
-            panel5.BackColor = Color.OrangeRed;
+            panel5.BackColor = Color.FromArgb(238, 131, 40);
             panel5.Location = new Point(0, 291);
             panel5.Name = "panel5";
             panel5.Size = new Size(5, 31);
@@ -246,7 +248,7 @@
             // 
             // panel4
             // 
-            panel4.BackColor = Color.OrangeRed;
+            panel4.BackColor = Color.FromArgb(238, 131, 40);
             panel4.Location = new Point(0, 254);
             panel4.Name = "panel4";
             panel4.Size = new Size(5, 31);
@@ -254,7 +256,7 @@
             // 
             // btnRutas
             // 
-            btnRutas.BackColor = Color.MidnightBlue;
+            btnRutas.BackColor = Color.Transparent;
             btnRutas.Cursor = Cursors.Hand;
             btnRutas.FlatAppearance.BorderSize = 0;
             btnRutas.FlatAppearance.MouseOverBackColor = Color.OrangeRed;
@@ -275,7 +277,7 @@
             // 
             // btnUnidades
             // 
-            btnUnidades.BackColor = Color.MidnightBlue;
+            btnUnidades.BackColor = Color.Transparent;
             btnUnidades.Cursor = Cursors.Hand;
             btnUnidades.FlatAppearance.BorderSize = 0;
             btnUnidades.FlatAppearance.MouseOverBackColor = Color.OrangeRed;
@@ -296,7 +298,7 @@
             // 
             // panel3
             // 
-            panel3.BackColor = Color.OrangeRed;
+            panel3.BackColor = Color.FromArgb(238, 131, 40);
             panel3.Location = new Point(0, 217);
             panel3.Name = "panel3";
             panel3.Size = new Size(5, 31);
@@ -304,7 +306,7 @@
             // 
             // panel2
             // 
-            panel2.BackColor = Color.OrangeRed;
+            panel2.BackColor = Color.FromArgb(238, 131, 40);
             panel2.Location = new Point(0, 180);
             panel2.Name = "panel2";
             panel2.Size = new Size(5, 31);
@@ -312,7 +314,7 @@
             // 
             // btnMonitoreo
             // 
-            btnMonitoreo.BackColor = Color.MidnightBlue;
+            btnMonitoreo.BackColor = Color.Transparent;
             btnMonitoreo.Cursor = Cursors.Hand;
             btnMonitoreo.FlatAppearance.BorderSize = 0;
             btnMonitoreo.FlatAppearance.MouseOverBackColor = Color.OrangeRed;
@@ -332,7 +334,7 @@
             // 
             // btnInicio
             // 
-            btnInicio.BackColor = Color.MidnightBlue;
+            btnInicio.BackColor = Color.Transparent;
             btnInicio.Cursor = Cursors.Hand;
             btnInicio.FlatAppearance.BorderSize = 0;
             btnInicio.FlatAppearance.MouseOverBackColor = Color.OrangeRed;

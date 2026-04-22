@@ -63,7 +63,7 @@
             // 
             // btnAdd
             // 
-            btnAdd.BackColor = Color.FromArgb(255, 128, 0);
+            btnAdd.BackColor = Color.FromArgb(238, 131, 40);
             btnAdd.Cursor = Cursors.Hand;
             btnAdd.FlatAppearance.BorderSize = 0;
             btnAdd.FlatStyle = FlatStyle.Flat;
@@ -91,7 +91,7 @@
             // 
             // btnVer
             // 
-            btnVer.BackColor = Color.DarkBlue;
+            btnVer.BackColor = Color.FromArgb(18, 67, 162);
             btnVer.Cursor = Cursors.Hand;
             btnVer.FlatAppearance.BorderSize = 0;
             btnVer.FlatStyle = FlatStyle.Flat;
@@ -108,7 +108,7 @@
             // 
             // btnMoniter
             // 
-            btnMoniter.BackColor = Color.FromArgb(255, 128, 0);
+            btnMoniter.BackColor = Color.FromArgb(238, 131, 40);
             btnMoniter.Cursor = Cursors.Hand;
             btnMoniter.FlatAppearance.BorderSize = 0;
             btnMoniter.FlatStyle = FlatStyle.Flat;
@@ -125,7 +125,7 @@
             // 
             // pnlAct
             // 
-            pnlAct.BackColor = Color.DarkBlue;
+            pnlAct.BackColor = Color.FromArgb(18, 67, 162);
             pnlAct.Controls.Add(lblAct);
             pnlAct.Controls.Add(label2);
             pnlAct.Location = new Point(12, 66);
@@ -161,7 +161,7 @@
             // 
             // pnlMan
             // 
-            pnlMan.BackColor = Color.FromArgb(255, 128, 0);
+            pnlMan.BackColor = Color.FromArgb(238, 131, 40);
             pnlMan.Controls.Add(lblMan);
             pnlMan.Controls.Add(label3);
             pnlMan.Location = new Point(229, 66);
@@ -196,7 +196,7 @@
             // 
             // pnlTur
             // 
-            pnlTur.BackColor = Color.DarkBlue;
+            pnlTur.BackColor = Color.FromArgb(18, 67, 162);
             pnlTur.Controls.Add(lblTur);
             pnlTur.Controls.Add(label4);
             pnlTur.Location = new Point(477, 66);
@@ -207,6 +207,7 @@
             // lblTur
             // 
             lblTur.AutoSize = true;
+            lblTur.BackColor = Color.Transparent;
             lblTur.Font = new Font("Segoe UI Variable Display", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblTur.ForeColor = Color.White;
             lblTur.Location = new Point(68, 42);

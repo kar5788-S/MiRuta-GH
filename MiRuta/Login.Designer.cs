@@ -30,6 +30,7 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Login));
             panel2 = new Panel();
+            btnRegistro = new Button();
             txtContraLogin = new TextBox();
             panel1 = new Panel();
             pictureBox1 = new PictureBox();
@@ -41,7 +42,6 @@
             label3 = new Label();
             txtUserLogin = new TextBox();
             label2 = new Label();
-            btnRegistro = new Button();
             panel2.SuspendLayout();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
@@ -68,6 +68,22 @@
             panel2.TabIndex = 1;
             panel2.Paint += panel2_Paint;
             // 
+            // btnRegistro
+            // 
+            btnRegistro.BackColor = Color.Transparent;
+            btnRegistro.Cursor = Cursors.Hand;
+            btnRegistro.FlatAppearance.BorderSize = 0;
+            btnRegistro.FlatStyle = FlatStyle.Flat;
+            btnRegistro.Font = new Font("Segoe UI Variable Display", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnRegistro.ForeColor = Color.FromArgb(238, 131, 40);
+            btnRegistro.Location = new Point(206, 280);
+            btnRegistro.Name = "btnRegistro";
+            btnRegistro.RightToLeft = RightToLeft.No;
+            btnRegistro.Size = new Size(323, 34);
+            btnRegistro.TabIndex = 13;
+            btnRegistro.Text = "Registrarse";
+            btnRegistro.UseVisualStyleBackColor = false;
+            // 
             // txtContraLogin
             // 
             txtContraLogin.Cursor = Cursors.IBeam;
@@ -82,7 +98,7 @@
             // 
             // panel1
             // 
-            panel1.BackColor = Color.MidnightBlue;
+            panel1.BackColor = Color.FromArgb(18, 67, 162);
             panel1.Controls.Add(pictureBox1);
             panel1.Controls.Add(label5);
             panel1.Dock = DockStyle.Left;
@@ -95,7 +111,7 @@
             // 
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
             pictureBox1.InitialImage = null;
-            pictureBox1.Location = new Point(23, 119);
+            pictureBox1.Location = new Point(25, 119);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(83, 83);
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
@@ -106,8 +122,8 @@
             // 
             label5.AutoSize = true;
             label5.Font = new Font("Segoe UI Variable Display", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label5.ForeColor = Color.OrangeRed;
-            label5.Location = new Point(19, 205);
+            label5.ForeColor = Color.White;
+            label5.Location = new Point(23, 205);
             label5.Name = "label5";
             label5.Size = new Size(89, 26);
             label5.TabIndex = 10;
@@ -119,7 +135,7 @@
             lblOlvideContra.AutoSize = true;
             lblOlvideContra.Cursor = Cursors.Hand;
             lblOlvideContra.Font = new Font("Segoe UI Variable Display", 9F, FontStyle.Bold);
-            lblOlvideContra.ForeColor = Color.OrangeRed;
+            lblOlvideContra.ForeColor = Color.FromArgb(238, 131, 40);
             lblOlvideContra.Location = new Point(292, 321);
             lblOlvideContra.Name = "lblOlvideContra";
             lblOlvideContra.Size = new Size(152, 16);
@@ -129,7 +145,7 @@
             // 
             // btnAcceder
             // 
-            btnAcceder.BackColor = Color.OrangeRed;
+            btnAcceder.BackColor = Color.FromArgb(238, 131, 40);
             btnAcceder.Cursor = Cursors.Hand;
             btnAcceder.FlatAppearance.BorderSize = 0;
             btnAcceder.FlatStyle = FlatStyle.Flat;
@@ -196,29 +212,13 @@
             // 
             label2.AutoSize = true;
             label2.Font = new Font("Segoe UI Variable Display", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label2.ForeColor = Color.OrangeRed;
+            label2.ForeColor = Color.FromArgb(238, 131, 40);
             label2.Location = new Point(272, 59);
             label2.Name = "label2";
             label2.Size = new Size(195, 32);
             label2.TabIndex = 1;
             label2.Text = "INICIAR SESIÓN";
             label2.Click += label2_Click;
-            // 
-            // btnRegistro
-            // 
-            btnRegistro.BackColor = Color.Transparent;
-            btnRegistro.Cursor = Cursors.Hand;
-            btnRegistro.FlatAppearance.BorderSize = 0;
-            btnRegistro.FlatStyle = FlatStyle.Flat;
-            btnRegistro.Font = new Font("Segoe UI Variable Display", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnRegistro.ForeColor = Color.OrangeRed;
-            btnRegistro.Location = new Point(206, 280);
-            btnRegistro.Name = "btnRegistro";
-            btnRegistro.RightToLeft = RightToLeft.No;
-            btnRegistro.Size = new Size(323, 34);
-            btnRegistro.TabIndex = 13;
-            btnRegistro.Text = "Registrarse";
-            btnRegistro.UseVisualStyleBackColor = false;
             // 
             // Login
             // 

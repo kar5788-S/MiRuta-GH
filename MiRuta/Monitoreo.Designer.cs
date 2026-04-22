@@ -29,18 +29,9 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Monitoreo));
-            dataGridView1 = new DataGridView();
             panel1 = new Panel();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            panel2 = new Panel();
             SuspendLayout();
-            // 
-            // dataGridView1
-            // 
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(430, 12);
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.Size = new Size(247, 526);
-            dataGridView1.TabIndex = 11;
             // 
             // panel1
             // 
@@ -50,23 +41,29 @@
             panel1.Size = new Size(412, 526);
             panel1.TabIndex = 12;
             // 
+            // panel2
+            // 
+            panel2.BackColor = Color.White;
+            panel2.Location = new Point(430, 12);
+            panel2.Name = "panel2";
+            panel2.Size = new Size(247, 526);
+            panel2.TabIndex = 13;
+            // 
             // Monitoreo
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(689, 550);
+            Controls.Add(panel2);
             Controls.Add(panel1);
-            Controls.Add(dataGridView1);
             FormBorderStyle = FormBorderStyle.None;
             Name = "Monitoreo";
             Text = "Monitoreo";
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             ResumeLayout(false);
         }
 
         #endregion
-
-        private DataGridView dataGridView1;
         private Panel panel1;
+        private Panel panel2;
     }
 }

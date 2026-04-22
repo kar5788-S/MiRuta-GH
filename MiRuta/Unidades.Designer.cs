@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Unidades));
             btnAdd = new Button();
             dgvUnidades = new DataGridView();
             label1 = new Label();
@@ -48,9 +49,11 @@
             btnAdd.FlatStyle = FlatStyle.Flat;
             btnAdd.Font = new Font("Segoe UI Variable Display", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnAdd.ForeColor = Color.White;
-            btnAdd.Location = new Point(481, 28);
+            btnAdd.Image = (Image)resources.GetObject("btnAdd.Image");
+            btnAdd.ImageAlign = ContentAlignment.MiddleLeft;
+            btnAdd.Location = new Point(460, 28);
             btnAdd.Name = "btnAdd";
-            btnAdd.Size = new Size(196, 34);
+            btnAdd.Size = new Size(217, 34);
             btnAdd.TabIndex = 15;
             btnAdd.Text = "Agregar nueva unidad";
             btnAdd.TextImageRelation = TextImageRelation.ImageBeforeText;
@@ -131,6 +134,7 @@
             txtSearch.Name = "txtSearch";
             txtSearch.Size = new Size(565, 23);
             txtSearch.TabIndex = 19;
+            txtSearch.TextChanged += txtSearch_TextChanged;
             // 
             // btnSearch
             // 

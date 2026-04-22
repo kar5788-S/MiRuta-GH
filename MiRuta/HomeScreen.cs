@@ -185,15 +185,17 @@ namespace MiRuta
 
             if (respuesta == DialogResult.Yes)
             {
-                // 2. Limpiamos los datos de la clase estática (¡Muy importante!)
                 SesionActual.IdUsuario = 0;
                 SesionActual.Username = null;
                 SesionActual.Rol = null;
 
-                // 3. Reiniciamos la aplicación para volver al Login limpiamente
-                // Esto cierra todas las ventanas abiertas, limpia la memoria y arranca desde cero.
                 Application.Restart();
             }
+        }
+
+        private void panel7_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

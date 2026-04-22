@@ -53,7 +53,7 @@ namespace MiRuta
                     DataTable tablaUnidades = new DataTable();
                     adaptador.Fill(tablaUnidades);
 
-                    
+
                     dgvUnidades.DataSource = tablaUnidades;
 
                     bd.cerrar();
@@ -147,6 +147,11 @@ namespace MiRuta
         private void btnSearch_Click(object sender, EventArgs e)
         {
             MostrarDatos(txtSearch.Text);
+        }
+
+        private void txtSearch_TextChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }
